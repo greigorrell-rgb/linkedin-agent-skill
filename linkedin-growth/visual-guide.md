@@ -1,0 +1,42 @@
+# Growth Idea LinkedIn visual design guide
+
+## Benchmark
+
+Use Greig's approved social examples as the reference for finish, headline scale, image treatment, spacing and brand consistency. Compare the newest design against the examples side by side, then check recent posts for repeated compositions, imagery, devices and headlines. The examples were unavailable when this guide was written. Use the requirements below until the reference comparison can be completed, and disclose when the comparison is unavailable.
+
+## Design decisions
+
+- Use a visual when it explains a decision, makes a comparison clearer, shows relevant work or substantiates a result. A text-only post is appropriate when the copy already carries the idea.
+- Start with the commercial takeaway. Use one impactful headline and a clear reading order from headline to proof or comparison to footer. Use grid alignment, generous margins, contrast and whitespace to make the important content obvious.
+- Use a 1080 × 1350 px canvas by default. Confirm actual dimensions in Canva. Keep **@yourgrowthideacoach** small, legible and centred near the bottom, within the safe margin.
+- Use navy, cyan and white consistently. Use yellow sparingly to draw attention to a specific detail. Follow verified reference colours and type when available.
+- Use relevant, approved construction photography when it helps tell the story. A site detail, trade process or piece of equipment should connect to the post. Check usage rights, crops, contrast and client privacy. Avoid implying a stock photo depicts a client or their results.
+- Choose a visual relationship that explains the point. Useful devices include proportional comparisons with a clear basis, cash timing diagrams, annotated site imagery, or consistent icons for steps. Avoid stock layouts, decorative icons, redundant copy and graphics that simply stack words and numbers on a dark background.
+- Preview the full canvas at roughly 360 px wide. Check headline readability, hierarchy, labels, footer, contrast and safe margins without zooming. Fix clipped type, cramped spacing, poor crops and distracting generated artefacts. Keep headline, figures and labels editable in Canva where supported.
+
+## Four visual styles
+
+| Style | Treatment |
+|---|---|
+| Commercial infographic | Navy field, white type and selective cyan emphasis. Explain the relationship between the numbers through a comparison or timeline. Put the commercial takeaway above the illustration. |
+| Construction-led | Use an industry photo that adds context. Try a split panel, tight detail crop or annotated photograph with a strong headline. Reserve yellow for a purposeful accent. |
+| Coaching insight | Use dark blue and intentional typographic composition. Give the insight a focal point through scale, alignment or a simple visual device tied to the lesson. Keep the wording brief. |
+| Testimonial or evidenced result | Use a verified quote or metric with enough context to understand it. Label illustrative figures, secure approval for client material, and protect confidential details. Keep public source and attribution information available for review. |
+
+For an order-book and cash-flow story, show *when* costs leave and payment arrives. Let the diagram explain the financing gap, then label the figures as illustrative. A typical before-payment timeline is more informative here than two disconnected totals.
+
+## Separate visual quality score
+
+| Criterion | Points |
+|---|---:|
+| Impact of headline and clarity of visual hierarchy | 25 |
+| Mobile readability, contrast and spacing | 20 |
+| Composition, craft and variety compared with recent posts | 20 |
+| Relevance of imagery or visual storytelling | 15 |
+| Brand consistency, canvas and footer | 10 |
+| Accuracy, evidence, rights and confidentiality | 10 |
+| **Total** | **100** |
+
+Score the actual preview, separately from the written editorial score. Aim for **85/100 or higher on each applicable score**. Revise a visual below 85 before presenting it as ready. If it cannot be reviewed or improved sufficiently, say so and present the written draft with the visual marked pending, or mark the visual score not applicable for a deliberately text-only post. Incorrect figures, unapproved client material or unreadable key copy require correction regardless of score.
+
+The review result includes both score breakdowns, the exact post text, recommended publication time, verified PostZen draft ID, and the Canva edit link and preview when available. If examples were inaccessible or the canvas differs from the default, report that explicitly. Post and visual are for review as a pair. Follow the existing PostZen draft-only approval workflow.

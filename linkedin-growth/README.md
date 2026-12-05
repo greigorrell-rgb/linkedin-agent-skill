@@ -11,6 +11,10 @@ The repository exposes all twelve skills through relative links in `.agents/skil
 
 Use the PostZen MCP over HTTPS with the managed bearer binding, as verified in the initial Cloud session. If MCP is unavailable, the REST equivalents are `GET /v1/accounts?platform=linkedin&status=connected`, `POST /v1/posts` with `isDraft: true`, and `GET /v1/posts/{postId}`. Send credentials only to the two configured PostZen hosts. Reference `li-publish` for payloads and post retrieval while following this project's draft-only rules.
 
+## Visual review
+
+Follow [the visual design guide](visual-guide.md) when a graphic adds value. Review the actual Canva preview against the guide and the available approved examples. Include its separate visual score, editable link and preview in the handoff. Both applicable editorial scores should reach 85/100. Preserve the Canva link and preview workflow when export or attachment is unavailable.
+
 ## Approval
 
 Open the draft in PostZen using its title or ID from the run result. Review the exact text, links, attachments, and selected LinkedIn account. If you request a revision, review the revised draft in full. Your approval applies only to the version you reviewed. Scheduling or publication requires your explicit approval of that exact revision. You handle the schedule or publish action directly in PostZen. Recurring runs leave all drafts waiting for that action. A draft review or approval message alone never triggers an API write that schedules or publishes.
