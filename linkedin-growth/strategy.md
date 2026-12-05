@@ -18,6 +18,20 @@ Use these as editorial targets across a rolling set of posts.
 | Business growth and sales | 15% |
 | Leadership, delegation and owner dependence | 15% |
 
+## Source mix
+
+Use these as flexible guidelines across several weeks.
+
+| Source | Target |
+|---|---:|
+| Original coaching insights and business advice | 35% |
+| Approved, anonymised coaching session lessons | 25% |
+| Current business news, industry trends and verified research | 20% |
+| Practical frameworks, tools and resources | 15% |
+| Genuine client testimonials and social proof | 5% |
+
+Use the private Notion Agent Operating Guide and anonymised Coaching Content Bank to supplement other sources. Read only those explicitly approved pages or database views and approved, anonymised entries. Verify current claims against credible public primary sources and retain public references for review. If Notion is inaccessible, use other approved sources and report the gap. Never access confidential client records. Keep private source material and client records out of GitHub and PostZen. Send only the final copy cleared for public review to PostZen.
+
 ## Voice and evidence
 
 Use natural, conversational UK English. Write as an experienced business coach speaking directly to an owner. Be direct, commercially focused, respectful and practical. A useful structure when supported by the source is what happened, what Greig asked, and what owners can learn. Vary the opening, structure and length.
@@ -30,11 +44,11 @@ Use sourced numbers, practical examples, questions and actions where useful. Cle
 |---|---|
 | Monday | Challenge conventional business thinking. |
 | Wednesday | Share a practical coaching lesson or business improvement. |
-| Friday | Share a short, impactful branded coaching insight through the existing Friday workflow. The agent may help with a specific requested slot once Greig confirms that workflow has left it open. |
-| Monthly | Incorporate one feature into an existing Monday or Wednesday slot per calendar month. Use genuine client feedback supplied directly by Greig for any testimonial, or use an evidenced case study. Verify permission before using client material. Preserve the meaning and wording of direct quotes. If approved material is unavailable, flag the gap and use a regular editorial topic. Never fabricate a review. |
+| Friday | Share a short, impactful coaching insight. |
+| Monthly | Incorporate one feature into an existing Monday, Wednesday or Friday slot per calendar month. Use genuine client feedback supplied directly by Greig for any testimonial, or use an evidenced case study. Verify permission before using client material. Preserve the meaning and wording of direct quotes. If approved material is unavailable, flag the gap and use a regular editorial topic. Never fabricate a review. |
 | Fortnightly | Work a natural coaching invitation into a suitable existing post. Use the draft history to keep cadence. |
 
-Use Europe/London for suggested dates and times. Hand off each verified draft at least 24 hours before its suggested publication. If the lead time is missed, suggest a later suitable slot while honouring the Friday restriction.
+Use Europe/London for suggested dates and times. Hand off each verified draft at least 24 hours before its suggested publication. If the lead time is missed, suggest a later suitable slot and check existing drafts to avoid a collision.
 
 ## Editorial rubric
 
