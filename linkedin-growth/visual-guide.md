@@ -2,7 +2,9 @@
 
 ## Benchmark
 
-Use Greig's approved social examples as the reference for finish, headline scale, image treatment, spacing and brand consistency. Compare the newest design against the examples side by side, then check recent posts for repeated compositions, imagery, devices and headlines. The examples were unavailable when this guide was written. Use the requirements below until the reference comparison can be completed, and disclose when the comparison is unavailable.
+Use the seven approved examples in the [visual reference index](visual-references/README.md) as the benchmark. Compare finished visuals against the nearest example at mobile scale. Use **Who are you about to attract more of?** for aligned comparisons, **A follow-up problem** for ordered metrics, **The Friday Test** for restrained hierarchy, and **Know, like and trust** for selective emphasis and attribution. The three construction-led examples show how relevant props, gradient-backed type, icons and contrasting choices can make an idea tangible. Match or exceed their finish while varying composition, typography treatments, icons and photograph crops across posts.
+
+If the example image files are inaccessible, use the documented observations and disclose that a direct comparison was unavailable. Never promote source figures or quotes from the examples as fresh evidence without verifying their context and clearance.
 
 ## Design decisions
 
