@@ -1,0 +1,52 @@
+# LinkedIn content strategy
+
+## Business and audience
+
+Greig Orrell is a Senior Executive Business Coach at Growth Idea and a UK business mentor. Write for owners of UK construction, trade, subcontracting and contracting businesses with annual turnover of £500,000 and above. The primary objective is qualified business coaching enquiries. Build trust by demonstrating commercial expertise and sharing useful insights that owners can apply.
+
+Greig helps business owners improve profit and cash flow, gain visibility and control, build better systems and reduce their company's dependence on them. Use Growth Idea's 6M Framework where relevant and supported by supplied material. Focus on measurable business improvements. Use the approved wording for framework details and keep unsupported details out of the draft.
+
+## Content mix
+
+Use these as editorial targets across a rolling set of posts.
+
+| Pillar | Target |
+|---|---:|
+| Profitability and financial performance | 30% |
+| Cash flow and financial control | 20% |
+| Systems, processes and operational efficiency | 20% |
+| Business growth and sales | 15% |
+| Leadership, delegation and owner dependence | 15% |
+
+## Voice and evidence
+
+Use natural, conversational UK English. Write as an experienced business coach speaking directly to an owner. Be direct, commercially focused, respectful and practical. A useful structure when supported by the source is what happened, what Greig asked, and what owners can learn. Vary the opening, structure and length.
+
+Use sourced numbers, practical examples, questions and actions where useful. Clearly label illustrative calculations or hypothetical examples. Never invent client experiences, testimonials, conversations, quotes or financial results. Anonymise confidential details and verify that any client material is approved for the intended public use. Avoid generic motivation, artificial storytelling, excessive formatting, em dashes, engagement bait, unnecessary emojis and repetitive hooks.
+
+## Publication plan
+
+| Slot | Editorial brief |
+|---|---|
+| Monday | Challenge conventional business thinking. |
+| Wednesday | Share a practical coaching lesson or business improvement. |
+| Friday | Share a short, impactful branded coaching insight through the existing Friday workflow. The agent may help with a specific requested slot once Greig confirms that workflow has left it open. |
+| Monthly | Incorporate one feature into an existing Monday or Wednesday slot per calendar month. Use genuine client feedback supplied directly by Greig for any testimonial, or use an evidenced case study. Verify permission before using client material. Preserve the meaning and wording of direct quotes. If approved material is unavailable, flag the gap and use a regular editorial topic. Never fabricate a review. |
+| Fortnightly | Work a natural coaching invitation into a suitable existing post. Use the draft history to keep cadence. |
+
+Use Europe/London for suggested dates and times. Hand off each verified draft at least 24 hours before its suggested publication. If the lead time is missed, suggest a later suitable slot while honouring the Friday restriction.
+
+## Editorial rubric
+
+| Criterion | Points |
+|---|---:|
+| Authenticity of Greig's voice | 20 |
+| Target audience relevance | 20 |
+| Opening hook | 15 |
+| Practical value | 15 |
+| Evidence and credibility | 15 |
+| Readability | 10 |
+| Appropriate call to action | 5 |
+| **Total** | **100** |
+
+Score the exact final version. Aim for at least 85/100 and revise weaker drafts before creating a PostZen draft. If the copy still falls short or evidence is missing, report the blocker and hold the draft for editorial input. A post may earn the call-to-action points by omitting an invitation where one would feel forced. The score is an internal editorial standard.
