@@ -6,6 +6,8 @@ Use the seven approved examples in the [visual reference index](visual-reference
 
 If the example image files are inaccessible, use the documented observations and disclose that a direct comparison was unavailable. Never promote source figures or quotes from the examples as fresh evidence without verifying their context and clearance.
 
+Use the [approved cash-flow graphic](visual-references/cash-flow-can-you-carry-the-job.png) as an additional benchmark for construction-led commercial graphics. Its site photography establishes the audience, and its three-stage timeline shows the funding gap before first payment. Match its headline impact, readable contrast, purposeful diagram and centred footer while varying layouts. Its supplied 1122 × 1402 px size is specific to that graphic. Keep 1080 × 1350 px as the default for new work.
+
 ## Design decisions
 
 - Use a visual when it explains a decision, makes a comparison clearer, shows relevant work or substantiates a result. A text-only post is appropriate when the copy already carries the idea.

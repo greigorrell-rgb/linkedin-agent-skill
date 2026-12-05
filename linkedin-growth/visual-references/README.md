@@ -15,3 +15,7 @@ Font descriptions are visual observations. Exact font families and colour values
 | **07. Stop competing on price. Compete on value.** | Oversized white and yellow headline creates an immediate two-part choice. Condensed lettering on the signs extends the story. | Site photo with shaded left text area and signpost at right. Opposing arrows embody the choice. Yellow annotation connects headline and props, with a white centred handle at the bottom. | Use an image-led decision metaphor when it clarifies the idea. Avoid competing emphasis between headline and props. No identifying client information visible. |
 
 For future visuals, compare the finished mobile preview to the closest references above and use a different composition or photographic device from recent posts. Match their clarity, hierarchy and finish while retaining the current portrait default and small centred handle.
+
+## Additional approved benchmark
+
+[Can you carry the job?](cash-flow-can-you-carry-the-job.png) is Greig's approved construction-led cash-flow graphic. The prominent headline, navy photo overlay, cyan timeline and takeaway panel show when money leaves and when payment arrives. The numbers are explicitly illustrative and the scene contains no client identifiers.
