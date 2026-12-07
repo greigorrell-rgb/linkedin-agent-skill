@@ -58,6 +58,8 @@ Use sourced numbers, practical examples, questions and actions where useful. Cle
 
 Use Europe/London for suggested dates and times. Hand off each verified draft at least 24 hours before its suggested publication. If the lead time is missed, suggest a later suitable slot and check existing drafts to avoid a collision.
 
+Keep testimonials and case studies anonymous in public-facing copy, graphics, alt text and PostZen titles. Omit client names, business names, logos and details that can identify them. Attribute quotations generically as “Client review”. Choose exact, non-identifying excerpts and leave identifying material out.
+
 ## Editorial rubric
 
 | Criterion | Points |
