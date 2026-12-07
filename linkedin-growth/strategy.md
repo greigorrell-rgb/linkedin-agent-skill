@@ -32,6 +32,10 @@ Use these as flexible guidelines across several weeks.
 
 Use the private Notion Agent Operating Guide and anonymised Coaching Content Bank to supplement other sources. Read only those explicitly approved pages or database views and approved, anonymised entries. Verify current claims against credible public primary sources and retain public references for review. If Notion is inaccessible, use other approved sources and report the gap. Never access confidential client records. Keep private source material and client records out of GitHub and PostZen. Send only the final copy cleared for public review to PostZen.
 
+## Sales and positioning
+
+Lead with the outcome the buyer wants. Name the problem they want removed or the goal they have struggled to reach. Then show, in plain language, how the offer changes their situation. If sales are weak, check whether that connection is clear before changing the pitch or offer. Bring in features, benefits, price, promotions, history or process when they help the buyer understand, trust or evaluate the outcome.
+
 ## Voice, evidence and hashtags
 
 Prioritise Greig's natural conversational UK coaching voice. Use direct questions, contractions and practical language Greig would use with a business owner. Use research and statistics when they strengthen the commercial lesson. Keep distracting statistics out even when they are accurate.
