@@ -10,7 +10,7 @@ Use the [approved cash-flow graphic](visual-references/cash-flow-can-you-carry-t
 
 ## Design decisions
 
-- Use a visual when it explains a decision, makes a comparison clearer, shows relevant work or substantiates a result. A text-only post is appropriate when the copy already carries the idea.
+- Use a visual when it explains a decision, makes a comparison clearer, shows relevant work or substantiates a result. For the regular Growth Agent workflow, prepare a matching branded image with each post; keep it concise if the copy carries the idea. A text-only fallback is incomplete and must be reported as such unless Greig specifically approves a text-only post.
 - Start with the commercial takeaway. Use one impactful headline and a clear reading order from headline to proof or comparison to footer. Use grid alignment, generous margins, contrast and whitespace to make the important content obvious.
 - Use a 1080 × 1350 px canvas by default. Confirm actual dimensions in Canva. Keep **@yourgrowthideacoach** small, legible and centred near the bottom, within the safe margin.
 - Use navy, cyan and white consistently. Use yellow sparingly to draw attention to a specific detail. Follow verified reference colours and type when available.
@@ -43,4 +43,4 @@ For an order-book and cash-flow story, show *when* costs leave and payment arriv
 
 Score the actual preview, separately from the written editorial score. Aim for **85/100 or higher on each applicable score**. Revise a visual below 85 before presenting it as ready. If it cannot be reviewed or improved sufficiently, say so and present the written draft with the visual marked pending, or mark the visual score not applicable for a deliberately text-only post. Incorrect figures, unapproved client material or unreadable key copy require correction regardless of score.
 
-The review result includes both score breakdowns, the exact post text, recommended publication time, verified PostZen draft ID, and the Canva edit link and preview when available. If examples were inaccessible or the canvas differs from the default, report that explicitly. Post and visual are for review as a pair. Follow the existing PostZen draft-only approval workflow.
+The review result includes both score breakdowns, the exact post text, recommended publication time, verified PostZen draft ID, and the Canva edit link and preview when available. If examples were inaccessible or the canvas differs from the default, report that explicitly. Post and visual are for review as a pair. Follow the [PostZen integration protocol](postzen-workflow.md) for a full-resolution asset, automatic attachment and independent readback. Recurring runs remain draft-only. Never treat a Canva thumbnail as a final export.
